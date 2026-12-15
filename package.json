@@ -1,0 +1,19 @@
+{
+  "name": "asteygo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c red,blue \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "dev:backend": "cd backend && alembic upgrade head && python -m app.seed && uvicorn app.main:app --reload --host 127.0.0.1 --port 8000",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend run test",
+    "test:backend": "cd backend && python -m pytest"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
