@@ -6,6 +6,7 @@ __pycache__/
 htmlcov/
 node_modules/
 frontend/dist/
+*.tsbuildinfo
 backend/data/*.db
 backend/data/*.db-*
 .env
