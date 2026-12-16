@@ -1,12 +1,13 @@
-import { Compass, LayoutDashboard, Map, Settings2 } from "lucide-react";
+import { Compass, LayoutDashboard, Map, Settings2, Sparkles } from "lucide-react";
 
-export type Page = "dashboard" | "trips" | "preferences";
+export type Page = "dashboard" | "trips" | "preferences" | "optimizer";
 
 export function Sidebar({ page, onNavigate }: { page: Page; onNavigate: (page: Page) => void }) {
   const links: { id: Page; label: string; icon: typeof LayoutDashboard }[] = [
     { id: "dashboard", label: "Overview", icon: LayoutDashboard },
     { id: "trips", label: "Your trips", icon: Map },
     { id: "preferences", label: "Group preferences", icon: Settings2 },
+    { id: "optimizer", label: "Optimize a trip", icon: Sparkles },
   ];
   return <aside className="sidebar">
     <button aria-label="Go to overview" className="brand" onClick={() => onNavigate("dashboard")}><span className="brand-mark"><Compass size={21} strokeWidth={2.2} /></span><span>asteygo<span className="brand-period">.</span></span></button>

@@ -1,57 +1,95 @@
-"""Plain-data interfaces for recommendation algorithms; intentionally framework-free."""
+"""Database-independent inputs and outputs for group travel optimization."""
 
 from dataclasses import dataclass
 from datetime import date
-from typing import Protocol
+from typing import Literal
 
 
 @dataclass(frozen=True)
-class PreferenceProfile:
-    budget_min: int | None = None
-    budget_max: int | None = None
+class Traveler:
+    id: str
+    name: str
+    max_budget: int
     available_from: date | None = None
     available_to: date | None = None
+    unavailable_dates: tuple[tuple[date, date], ...] = ()
     preferred_destinations: tuple[str, ...] = ()
-    activities: tuple[str, ...] = ()
-    accommodation: str = ""
-    transportation: str = ""
-    dealbreakers: tuple[str, ...] = ()
+    excluded_destinations: tuple[str, ...] = ()
+    preferred_activities: tuple[str, ...] = ()
+    required_accommodation_tags: tuple[str, ...] = ()
+    preferred_accommodation_tags: tuple[str, ...] = ()
+    preferred_transport_modes: tuple[str, ...] = ()
+    excluded_transport_modes: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
-class CandidateDestination:
+class Destination:
+    id: str
     name: str
-    estimated_cost: int | None = None
-    suggested_start: date | None = None
-    suggested_end: date | None = None
     activities: tuple[str, ...] = ()
 
 
 @dataclass(frozen=True)
-class ConstraintResult:
-    satisfied: bool
-    reasons: tuple[str, ...] = ()
+class TravelWindow:
+    id: str
+    start_date: date
+    end_date: date
 
 
 @dataclass(frozen=True)
-class ScoreResult:
-    score: float
-    reasons: tuple[str, ...] = ()
+class AccommodationOption:
+    id: str
+    destination_id: str
+    capacity: int
+    cost_per_traveler: int
+    tags: tuple[str, ...] = ()
+    window_costs: tuple[tuple[str, int], ...] = ()
 
 
-class HardConstraintEvaluator(Protocol):
-    def evaluate(self, preferences: tuple[PreferenceProfile, ...], candidate: CandidateDestination) -> ConstraintResult: ...
+@dataclass(frozen=True)
+class TransportationOption:
+    id: str
+    destination_id: str
+    mode: str
+    capacity: int
+    cost_per_traveler: int
+    window_costs: tuple[tuple[str, int], ...] = ()
 
 
-class SoftPreferenceScorer(Protocol):
-    def score(self, preferences: tuple[PreferenceProfile, ...], candidate: CandidateDestination) -> ScoreResult: ...
+@dataclass(frozen=True)
+class OptimizationProblem:
+    travelers: tuple[Traveler, ...]
+    destinations: tuple[Destination, ...]
+    travel_windows: tuple[TravelWindow, ...]
+    accommodations: tuple[AccommodationOption, ...]
+    transportation: tuple[TransportationOption, ...]
+    time_limit_seconds: float = 10
 
 
-class CompatibilityScorer(Protocol):
-    def score(self, preferences: tuple[PreferenceProfile, ...]) -> ScoreResult: ...
+@dataclass(frozen=True)
+class TravelerPlan:
+    traveler_id: str
+    traveler_name: str
+    accommodation_id: str
+    transportation_id: str
+    estimated_cost: int
+    satisfaction_score: int
+    explanation: tuple[str, ...]
 
 
-class DestinationRecommender(Protocol):
-    def recommend(
-        self, preferences: tuple[PreferenceProfile, ...], candidates: tuple[CandidateDestination, ...]
-    ) -> tuple[CandidateDestination, ...]: ...
+@dataclass(frozen=True)
+class OptimizationResult:
+    status: Literal["OPTIMAL", "FEASIBLE", "INFEASIBLE", "UNKNOWN"]
+    destination_id: str | None
+    destination_name: str | None
+    travel_window_id: str | None
+    start_date: date | None
+    end_date: date | None
+    traveler_plans: tuple[TravelerPlan, ...]
+    total_estimated_cost: int | None
+    total_satisfaction_score: int | None
+    objective_value: int | None
+    best_objective_bound: float | None
+    optimality_gap_percent: float | None
+    solve_time_ms: int
+    explanation: tuple[str, ...]

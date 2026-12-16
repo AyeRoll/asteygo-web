@@ -49,13 +49,23 @@ def test_participants_preferences_and_cascade(client):
         json={
             "budget_min": 500,
             "budget_max": 1400,
+            "unavailable_dates": [{"start_date": "2027-07-01", "end_date": "2027-07-03"}],
             "activities": ["food", "walking"],
             "preferred_destinations": ["Japan"],
+            "excluded_destinations": ["France"],
+            "required_accommodation_tags": ["accessible"],
+            "excluded_transport_modes": ["overnight"],
             "dealbreakers": ["No red-eye flights"],
         },
     )
     assert preferences.status_code == 200
     assert preferences.json()["budget_max"] == 1400
+    assert preferences.json()["excluded_destinations"] == ["France"]
+    assert preferences.json()["unavailable_dates"] == [
+        {"start_date": "2027-07-01", "end_date": "2027-07-03"}
+    ]
+    assert preferences.json()["required_accommodation_tags"] == ["accessible"]
+    assert preferences.json()["excluded_transport_modes"] == ["overnight"]
     assert client.get(f"/api/v1/trips/{trip['id']}").json()["participants"][0]["preferences"]["activities"] == [
         "food", "walking"
     ]

@@ -5,8 +5,12 @@ export interface Preference {
   budget_max: number | null;
   available_from: string | null;
   available_to: string | null;
+  unavailable_dates: { start_date: string; end_date: string }[];
   preferred_destinations: string[];
   activities: string[];
+  excluded_destinations: string[];
+  required_accommodation_tags: string[];
+  excluded_transport_modes: string[];
   accommodation: string;
   transportation: string;
   dealbreakers: string[];
@@ -45,6 +49,69 @@ export interface DashboardSummary {
   recently_created: TripSummary[];
 }
 
+export interface OptimizationTraveler {
+  id: string;
+  name: string;
+  max_budget: number;
+  available_from: string | null;
+  available_to: string | null;
+  preferred_destinations: string[];
+  excluded_destinations: string[];
+  preferred_activities: string[];
+  required_accommodation_tags: string[];
+  preferred_accommodation_tags: string[];
+  preferred_transport_modes: string[];
+  excluded_transport_modes: string[];
+}
+
+export interface OptimizationProblem {
+  travelers: OptimizationTraveler[];
+  destinations: { id: string; name: string; activities: string[] }[];
+  travel_windows: { id: string; start_date: string; end_date: string }[];
+  accommodations: {
+    id: string;
+    destination_id: string;
+    capacity: number;
+    cost_per_traveler: number;
+    tags: string[];
+    window_costs: Record<string, number>;
+  }[];
+  transportation: {
+    id: string;
+    destination_id: string;
+    mode: string;
+    capacity: number;
+    cost_per_traveler: number;
+    window_costs: Record<string, number>;
+  }[];
+  time_limit_seconds: number;
+}
+
+export interface OptimizationResult {
+  status: "OPTIMAL" | "FEASIBLE" | "INFEASIBLE" | "UNKNOWN";
+  destination_id: string | null;
+  destination_name: string | null;
+  travel_window_id: string | null;
+  start_date: string | null;
+  end_date: string | null;
+  traveler_plans: {
+    traveler_id: string;
+    traveler_name: string;
+    accommodation_id: string;
+    transportation_id: string;
+    estimated_cost: number;
+    satisfaction_score: number;
+    explanation: string[];
+  }[];
+  total_estimated_cost: number | null;
+  total_satisfaction_score: number | null;
+  objective_value: number | null;
+  best_objective_bound: number | null;
+  optimality_gap_percent: number | null;
+  solve_time_ms: number;
+  explanation: string[];
+}
+
 export type TripInput = Pick<Trip, "name" | "destination" | "start_date" | "end_date" | "description">;
 
 const apiBase = import.meta.env.VITE_API_BASE_URL ?? "";
@@ -80,4 +147,6 @@ export const api = {
     request<Preference>(`/trips/${tripId}/participants/${participantId}/preferences`, {
       method: "PUT", body: JSON.stringify(preference),
     }),
+  optimize: (problem: OptimizationProblem) =>
+    request<OptimizationResult>("/optimization/solve", { method: "POST", body: JSON.stringify(problem) }),
 };
