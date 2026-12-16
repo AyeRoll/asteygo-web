@@ -1,1 +1,1 @@
-"""Database-independent contracts for future group-travel intelligence."""
+"""Database-independent group travel optimization contracts and algorithms."""

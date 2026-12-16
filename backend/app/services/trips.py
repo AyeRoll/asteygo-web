@@ -75,12 +75,20 @@ def remove_participant(db: Session, participant: Participant) -> None:
 
 
 def save_preferences(db: Session, participant: Participant, data: PreferenceWrite):
+    values = data.model_dump(exclude={"unavailable_dates"})
+    values["unavailable_dates"] = [
+        {
+            "start_date": date_range.start_date.isoformat(),
+            "end_date": date_range.end_date.isoformat(),
+        }
+        for date_range in data.unavailable_dates
+    ]
     if participant.preferences is None:
         from app.models.preference import TravelPreference
 
-        participant.preferences = TravelPreference(**data.model_dump())
+        participant.preferences = TravelPreference(**values)
     else:
-        for key, value in data.model_dump().items():
+        for key, value in values.items():
             setattr(participant.preferences, key, value)
     db.commit()
     db.refresh(participant)

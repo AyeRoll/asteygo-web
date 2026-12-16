@@ -4,6 +4,7 @@ import { Sidebar, type Page } from "./components/Sidebar";
 import { TripDialog } from "./components/TripDialog";
 import { Dashboard } from "./features/dashboard/Dashboard";
 import { PreferencesPage } from "./features/preferences/PreferencesPage";
+import { OptimizationPage } from "./features/optimization/OptimizationPage";
 import { TripDetails } from "./features/trips/TripDetails";
 import { TripsPage } from "./features/trips/TripsPage";
 import { api, type DashboardSummary, type Preference, type Trip, type TripInput } from "./lib/api";
@@ -95,7 +96,8 @@ export default function App() {
         : selectedTrip ? <TripDetails key={selectedTrip.id} onAddMember={addMember} onBack={() => setSelectedTrip(null)} onDelete={() => void removeTrip()} onEdit={() => setEditingTrip(selectedTrip)} onRemoveMember={removeMember} onSavePreferences={savePreferences} trip={selectedTrip} />
           : page === "dashboard" ? <Dashboard onCreate={() => setEditingTrip(null)} onOpen={(trip) => void openTrip(trip.id)} onSeeTrips={() => navigate("trips")} summary={summary} trips={trips} />
             : page === "trips" ? <TripsPage onCreate={() => setEditingTrip(null)} onOpen={(trip) => void openTrip(trip.id)} trips={trips} />
-              : <PreferencesPage onOpen={(trip) => void openTrip(trip.id)} trips={trips} />}
+              : page === "preferences" ? <PreferencesPage onOpen={(trip) => void openTrip(trip.id)} trips={trips} />
+                : <OptimizationPage trips={trips} />}
     </main>
     {editingTrip !== undefined && <TripDialog key={editingTrip?.id ?? "new-trip"} onClose={() => setEditingTrip(undefined)} onSave={saveTrip} trip={editingTrip} />}
   </div>;
