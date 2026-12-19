@@ -1,0 +1,201 @@
+﻿tag,tag_group,description
+city-break,Travel Styles,Use for destinations that suit city break trips.
+weekend-getaway,Travel Styles,Use for destinations that suit weekend getaway trips.
+romantic-getaway,Travel Styles,Use for destinations that suit romantic getaway trips.
+family-friendly,Travel Styles,Use for destinations that suit family friendly trips.
+solo-travel,Travel Styles,Use for destinations that suit solo travel trips.
+group-travel,Travel Styles,Use for destinations that suit group travel trips.
+luxury-travel,Travel Styles,Use for destinations that suit luxury travel trips.
+adventure-trip,Travel Styles,Use for destinations that suit adventure trip trips.
+slow-travel,Travel Styles,Use for destinations that suit slow travel trips.
+road-trip,Travel Styles,Use for destinations that suit road trip trips.
+outdoor-getaway,Travel Styles,Use for destinations that suit outdoor getaway trips.
+cultural-trip,Travel Styles,Use for destinations that suit cultural trip trips.
+food-trip,Travel Styles,Use for destinations that suit food trip trips.
+nightlife-trip,Travel Styles,Use for destinations that suit nightlife trip trips.
+wellness-retreat,Travel Styles,Use for destinations that suit wellness retreat trips.
+long-stay-friendly,Travel Styles,Use for destinations that suit long stay friendly trips.
+digital-nomad,Travel Styles,Use for destinations that suit digital nomad trips.
+business-travel,Travel Styles,Use for destinations that suit business travel trips.
+urban,Travel Styles,Use for destinations that suit urban trips.
+walkable,Travel Styles,Use for destinations that suit walkable trips.
+relaxed-pace,Travel Styles,Use for destinations that suit relaxed pace trips.
+local-experiences,Travel Styles,Use for destinations that suit local experiences trips.
+popular-destination,Travel Styles,Use for destinations that suit popular destination trips.
+many-attractions,Travel Styles,Use for destinations that suit many attractions trips.
+hot-weather,Travel Styles,Use for destinations that suit hot weather trips.
+warm-weather,Travel Styles,Use for destinations that suit warm weather trips.
+cool-weather,Travel Styles,Use for destinations that suit cool weather trips.
+cold-weather,Travel Styles,Use for destinations that suit cold weather trips.
+food,Food & Nightlife,Use for dining and evening options centered on food.
+nightlife,Food & Nightlife,Use for dining and evening options centered on nightlife.
+street-food,Food & Nightlife,Use for dining and evening options centered on street food.
+fine-dining,Food & Nightlife,Use for dining and evening options centered on fine dining.
+local-cuisine,Food & Nightlife,Use for dining and evening options centered on local cuisine.
+food-markets,Food & Nightlife,Use for dining and evening options centered on food markets.
+seafood,Food & Nightlife,Use for dining and evening options centered on seafood.
+cafe-culture,Food & Nightlife,Use for dining and evening options centered on cafe culture.
+coffee,Food & Nightlife,Use for dining and evening options centered on coffee.
+bakeries,Food & Nightlife,Use for dining and evening options centered on bakeries.
+brunch,Food & Nightlife,Use for dining and evening options centered on brunch.
+craft-beer,Food & Nightlife,Use for dining and evening options centered on craft beer.
+wine-bars,Food & Nightlife,Use for dining and evening options centered on wine bars.
+cocktail-bars,Food & Nightlife,Use for dining and evening options centered on cocktail bars.
+live-music,Food & Nightlife,Use for dining and evening options centered on live music.
+rooftop-bars,Food & Nightlife,Use for dining and evening options centered on rooftop bars.
+food-festivals,Food & Nightlife,Use for dining and evening options centered on food festivals.
+vegetarian-food,Food & Nightlife,Use for dining and evening options centered on vegetarian food.
+vegan-food,Food & Nightlife,Use for dining and evening options centered on vegan food.
+traditional-food,Food & Nightlife,Use for dining and evening options centered on traditional food.
+cooking-classes,Food & Nightlife,Use for dining and evening options centered on cooking classes.
+brewery-tours,Food & Nightlife,Use for dining and evening options centered on brewery tours.
+distillery-tours,Food & Nightlife,Use for dining and evening options centered on distillery tours.
+late-night-eats,Food & Nightlife,Use for dining and evening options centered on late night eats.
+culture,Culture & History,Use for destinations with culture attractions or experiences.
+history,Culture & History,Use for destinations with history attractions or experiences.
+heritage,Culture & History,Use for destinations with heritage attractions or experiences.
+historic-sites,Culture & History,Use for destinations with historic sites attractions or experiences.
+ancient-ruins,Culture & History,Use for destinations with ancient ruins attractions or experiences.
+archaeological-sites,Culture & History,Use for destinations with archaeological sites attractions or experiences.
+religious-sites,Culture & History,Use for destinations with religious sites attractions or experiences.
+temples,Culture & History,Use for destinations with temples attractions or experiences.
+churches,Culture & History,Use for destinations with churches attractions or experiences.
+mosques,Culture & History,Use for destinations with mosques attractions or experiences.
+festivals,Culture & History,Use for destinations with festivals attractions or experiences.
+local-traditions,Culture & History,Use for destinations with local traditions attractions or experiences.
+indigenous-culture,Culture & History,Use for destinations with indigenous culture attractions or experiences.
+literature,Culture & History,Use for destinations with literature attractions or experiences.
+music-scene,Culture & History,Use for destinations with music scene attractions or experiences.
+performing-arts,Culture & History,Use for destinations with performing arts attractions or experiences.
+folk-art,Culture & History,Use for destinations with folk art attractions or experiences.
+cultural-quarter,Culture & History,Use for destinations with cultural quarter attractions or experiences.
+royal-history,Culture & History,Use for destinations with royal history attractions or experiences.
+colonial-history,Culture & History,Use for destinations with colonial history attractions or experiences.
+war-history,Culture & History,Use for destinations with war history attractions or experiences.
+sacred-sites,Culture & History,Use for destinations with sacred sites attractions or experiences.
+craft-traditions,Culture & History,Use for destinations with craft traditions attractions or experiences.
+unesco-sites,Culture & History,Use for destinations with UNESCO heritage sites attractions or experiences.
+nature,Nature & Adventure,Use for destinations offering nature and outdoor activities.
+outdoor-adventure,Nature & Adventure,Use for destinations offering outdoor adventure and outdoor activities.
+scenic,Nature & Adventure,Use for destinations offering scenic and outdoor activities.
+parks,Nature & Adventure,Use for destinations offering parks and outdoor activities.
+national-parks,Nature & Adventure,Use for destinations offering national parks and outdoor activities.
+hiking,Nature & Adventure,Use for destinations offering hiking and outdoor activities.
+trekking,Nature & Adventure,Use for destinations offering trekking and outdoor activities.
+cycling,Nature & Adventure,Use for destinations offering cycling and outdoor activities.
+mountain-views,Nature & Adventure,Use for destinations offering mountain views and outdoor activities.
+mountain-town,Nature & Adventure,Use for destinations offering mountain town and outdoor activities.
+forests,Nature & Adventure,Use for destinations offering forests and outdoor activities.
+lakes,Nature & Adventure,Use for destinations offering lakes and outdoor activities.
+rivers,Nature & Adventure,Use for destinations offering rivers and outdoor activities.
+waterfalls,Nature & Adventure,Use for destinations offering waterfalls and outdoor activities.
+wildlife,Nature & Adventure,Use for destinations offering wildlife and outdoor activities.
+safari,Nature & Adventure,Use for destinations offering safari and outdoor activities.
+birdwatching,Nature & Adventure,Use for destinations offering birdwatching and outdoor activities.
+stargazing,Nature & Adventure,Use for destinations offering stargazing and outdoor activities.
+camping,Nature & Adventure,Use for destinations offering camping and outdoor activities.
+skiing,Nature & Adventure,Use for destinations offering skiing and outdoor activities.
+snowboarding,Nature & Adventure,Use for destinations offering snowboarding and outdoor activities.
+winter-sports,Nature & Adventure,Use for destinations offering winter sports and outdoor activities.
+desert-adventure,Nature & Adventure,Use for destinations offering desert adventure and outdoor activities.
+hot-springs,Nature & Adventure,Use for destinations offering hot springs and outdoor activities.
+beach,Coastal Experiences,Use for destinations offering beach and waterfront activities.
+coastal,Coastal Experiences,Use for destinations offering coastal and waterfront activities.
+waterfront,Coastal Experiences,Use for destinations offering waterfront and waterfront activities.
+island-hopping,Coastal Experiences,Use for destinations offering island hopping and waterfront activities.
+island-escape,Coastal Experiences,Use for destinations offering island escape and waterfront activities.
+snorkeling,Coastal Experiences,Use for destinations offering snorkeling and waterfront activities.
+scuba-diving,Coastal Experiences,Use for destinations offering scuba diving and waterfront activities.
+surfing,Coastal Experiences,Use for destinations offering surfing and waterfront activities.
+sailing,Coastal Experiences,Use for destinations offering sailing and waterfront activities.
+boating,Coastal Experiences,Use for destinations offering boating and waterfront activities.
+kayaking,Coastal Experiences,Use for destinations offering kayaking and waterfront activities.
+whale-watching,Coastal Experiences,Use for destinations offering whale watching and waterfront activities.
+marine-life,Coastal Experiences,Use for destinations offering marine life and waterfront activities.
+harbor-city,Coastal Experiences,Use for destinations offering harbor city and waterfront activities.
+seaside-dining,Coastal Experiences,Use for destinations offering seaside dining and waterfront activities.
+beach-resorts,Coastal Experiences,Use for destinations offering beach resorts and waterfront activities.
+coastal-hikes,Coastal Experiences,Use for destinations offering coastal hikes and waterfront activities.
+sunset-cruises,Coastal Experiences,Use for destinations offering sunset cruises and waterfront activities.
+fishing-trips,Coastal Experiences,Use for destinations offering fishing trips and waterfront activities.
+architecture,Architecture & Arts,"Use for destinations known for architecture, art, or notable landmarks."
+arts,Architecture & Arts,"Use for destinations known for arts, art, or notable landmarks."
+museums,Architecture & Arts,"Use for destinations known for museums, art, or notable landmarks."
+art-galleries,Architecture & Arts,"Use for destinations known for art galleries, art, or notable landmarks."
+contemporary-art,Architecture & Arts,"Use for destinations known for contemporary art, art, or notable landmarks."
+street-art,Architecture & Arts,"Use for destinations known for street art, art, or notable landmarks."
+design-districts,Architecture & Arts,"Use for destinations known for design districts, art, or notable landmarks."
+modern-architecture,Architecture & Arts,"Use for destinations known for modern architecture, art, or notable landmarks."
+historic-architecture,Architecture & Arts,"Use for destinations known for historic architecture, art, or notable landmarks."
+traditional-architecture,Architecture & Arts,"Use for destinations known for traditional architecture, art, or notable landmarks."
+castles,Architecture & Arts,"Use for destinations known for castles, art, or notable landmarks."
+palaces,Architecture & Arts,"Use for destinations known for palaces, art, or notable landmarks."
+cathedrals,Architecture & Arts,"Use for destinations known for cathedrals, art, or notable landmarks."
+bridges,Architecture & Arts,"Use for destinations known for bridges, art, or notable landmarks."
+monuments,Architecture & Arts,"Use for destinations known for monuments, art, or notable landmarks."
+theaters,Architecture & Arts,"Use for destinations known for theaters, art, or notable landmarks."
+opera,Architecture & Arts,"Use for destinations known for opera, art, or notable landmarks."
+art-fairs,Architecture & Arts,"Use for destinations known for art fairs, art, or notable landmarks."
+public-art,Architecture & Arts,"Use for destinations known for public art, art, or notable landmarks."
+photography-spots,Architecture & Arts,"Use for destinations known for photography spots, art, or notable landmarks."
+urban-landmarks,Architecture & Arts,"Use for destinations known for urban landmarks, art, or notable landmarks."
+creative-districts,Architecture & Arts,"Use for destinations known for creative districts, art, or notable landmarks."
+public-transit,Transportation,Use for destinations with public transit access or local travel options.
+metro-access,Transportation,Use for destinations with metro access access or local travel options.
+train-travel,Transportation,Use for destinations with train travel access or local travel options.
+high-speed-rail,Transportation,Use for destinations with high speed rail access or local travel options.
+rail-journeys,Transportation,Use for destinations with rail journeys access or local travel options.
+scenic-trains,Transportation,Use for destinations with scenic trains access or local travel options.
+ferry-access,Transportation,Use for destinations with ferry access access or local travel options.
+airport-hub,Transportation,Use for destinations with airport hub access or local travel options.
+direct-flights,Transportation,Use for destinations with direct flights access or local travel options.
+walkable-center,Transportation,Use for destinations with walkable center access or local travel options.
+bike-friendly,Transportation,Use for destinations with bike friendly access or local travel options.
+road-trip-stop,Transportation,Use for destinations with road trip stop access or local travel options.
+car-free-travel,Transportation,Use for destinations with car free travel access or local travel options.
+transit-friendly,Transportation,Use for destinations with transit friendly access or local travel options.
+cable-cars,Transportation,Use for destinations with cable cars access or local travel options.
+historic-trams,Transportation,Use for destinations with historic trams access or local travel options.
+river-cruises,Transportation,Use for destinations with river cruises access or local travel options.
+easy-connections,Transportation,Use for destinations with easy connections access or local travel options.
+shopping,Shopping,Use for destinations with shopping and local retail experiences.
+local-markets,Shopping,Use for destinations with local markets and local retail experiences.
+street-markets,Shopping,Use for destinations with street markets and local retail experiences.
+boutiques,Shopping,Use for destinations with boutiques and local retail experiences.
+luxury-shopping,Shopping,Use for destinations with luxury shopping and local retail experiences.
+vintage-shopping,Shopping,Use for destinations with vintage shopping and local retail experiences.
+thrift-shopping,Shopping,Use for destinations with thrift shopping and local retail experiences.
+outlet-shopping,Shopping,Use for destinations with outlet shopping and local retail experiences.
+malls,Shopping,Use for destinations with malls and local retail experiences.
+artisan-shops,Shopping,Use for destinations with artisan shops and local retail experiences.
+craft-markets,Shopping,Use for destinations with craft markets and local retail experiences.
+souvenir-shopping,Shopping,Use for destinations with souvenir shopping and local retail experiences.
+fashion-district,Shopping,Use for destinations with fashion district and local retail experiences.
+antique-shops,Shopping,Use for destinations with antique shops and local retail experiences.
+bookshops,Shopping,Use for destinations with bookshops and local retail experiences.
+shopping-streets,Shopping,Use for destinations with shopping streets and local retail experiences.
+budget-friendly,Cost & Affordability,Use when budget friendly is an important part of the trip budget.
+affordable-stays,Cost & Affordability,Use when affordable stays is an important part of the trip budget.
+free-attractions,Cost & Affordability,Use when free attractions is an important part of the trip budget.
+low-cost-food,Cost & Affordability,Use when low cost food is an important part of the trip budget.
+value-destination,Cost & Affordability,Use when value destination is an important part of the trip budget.
+moderate-cost,Cost & Affordability,Use when moderate cost is an important part of the trip budget.
+premium-cost,Cost & Affordability,Use when premium cost is an important part of the trip budget.
+luxury-stays,Cost & Affordability,Use when luxury stays is an important part of the trip budget.
+backpacker-friendly,Cost & Affordability,Use when backpacker friendly is an important part of the trip budget.
+midrange-travel,Cost & Affordability,Use when midrange travel is an important part of the trip budget.
+expensive-destination,Cost & Affordability,Use when expensive destination is an important part of the trip budget.
+cost-effective-transit,Cost & Affordability,Use when cost effective transit is an important part of the trip budget.
+travel-deals,Cost & Affordability,Use when travel deals is an important part of the trip budget.
+off-season-value,Cost & Affordability,Use when off season value is an important part of the trip budget.
+very-cheap-destination,Cost & Affordability,Use when very cheap destination is an important part of the trip budget.
+cheap-eats,Cost & Affordability,Use when cheap eats is an important part of the trip budget.
+affordable-shopping,Cost & Affordability,Use when affordable shopping is an important part of the trip budget.
+pay-to-play-attractions,Cost & Affordability,Use when pay to play attractions is an important part of the trip budget.
+great-value-stays,Cost & Affordability,Use when great value stays is an important part of the trip budget.
+splurge-worthy,Cost & Affordability,Use when splurge worthy is an important part of the trip budget.
+high-end-dining,Cost & Affordability,Use when high end dining is an important part of the trip budget.
+daily-budget-friendly,Cost & Affordability,Use when daily budget friendly is an important part of the trip budget.
+low-cost-city-break,Cost & Affordability,Use when low cost city break is an important part of the trip budget.
+cost-conscious-travel,Cost & Affordability,Use when cost conscious travel is an important part of the trip budget.
+seasonal-value,Cost & Affordability,Use when seasonal value is an important part of the trip budget.
